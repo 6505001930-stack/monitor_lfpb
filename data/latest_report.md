@@ -1,33 +1,33 @@
-# LFPB weather report — 2026-12-05T22:39:44.301448+00:00
+# LFPB weather report — 2026-12-06T03:29:36.690438+00:00
 
-## Open-Meteo daily max (2026-12-05)
+## Open-Meteo daily max (2026-12-06)
 
 | Model | Prev (°C) | Now (°C) | Delta |
 |---|---|---|---|
-| ecmwf_ifs025 | 6.3 | 6.3 | 0.0 |
-| gfs_seamless | 6.8 | 6.2 | -0.6 |
-| icon_seamless | 6.4 | 6.4 | 0.0 |
-| meteofrance_seamless | 6.1 | 6.1 | 0.0 |
-| ukmo_seamless | 6.7 | 6.7 | 0.0 |
-| gem_seamless | 6.2 | 6.2 | 0.0 |
+| ecmwf_ifs025 | 6.3 | 4.3 | -2.0 |
+| gfs_seamless | 6.2 | 6.4 | +0.2 |
+| icon_seamless | 6.4 | 4.6 | -1.8 |
+| meteofrance_seamless | 6.1 | 4.8 | -1.3 |
+| ukmo_seamless | 6.7 | 4.4 | -2.3 |
+| gem_seamless | 6.2 | 4.8 | -1.4 |
 
-Consensus range: **6.1–6.7°C** (mean 6.3°C)
+Consensus range: **4.3–6.4°C** (mean 4.9°C)
 
 ## TAF
-Issued: 2026-12-05T17:00:00.000Z
+Issued: 2026-12-05T23:00:00.000Z
 ```
-TAF LFPB 051700Z 0518/0618 VRB02KT 9999 SCT010 OVC015 PROB30 TEMPO 0519/0522 4000 -DZ BECMG 0523/0601 OVC020 TEMPO 0603/0608 4000 BR PROB40 TEMPO 0603/0607 1500 BR BECMG 0606/0607 OVC008 BECMG 0611/0613 CAVOK
+TAF LFPB 052300Z 0600/0624 03003KT 7000 FEW010 SCT012 OVC016 PROB40 TEMPO 0600/0609 4000 BR OVC012 BECMG 0606/0608 OVC010 BECMG 0611/0613 CAVOK PROB40 0621/0624 4000 BR
 ```
 
 **TAF changed since last run.**
 Previous:
 ```
-TAF LFPB 050500Z 0506/0606 05005KT 7000 FEW008 OVC015 BECMG 0519/0521 FEW010 BKN020 BECMG 0604/0606 BKN010 PROB40 0605/0606 BKN006
+TAF LFPB 051700Z 0518/0618 VRB02KT 9999 SCT010 OVC015 PROB30 TEMPO 0519/0522 4000 -DZ BECMG 0523/0601 OVC020 TEMPO 0603/0608 4000 BR PROB40 TEMPO 0603/0607 1500 BR BECMG 0606/0607 OVC008 BECMG 0611/0613 CAVOK
 ```
 
 ## METAR (latest)
-`METAR LFPB 052230Z AUTO VRB02KT 8000 FEW007 OVC018 05/04 Q1036 NOSIG`
+`METAR LFPB 060300Z AUTO 04007KT 9999 OVC016 04/01 Q1037 TEMPO 4000 BR OVC012`
 
 ## Meteo-France station observation (Le Bourget, 95088001)
-Validity: 2026-12-05T22:30:00Z
-Temp: 4.6°C, Humidity: 94%, Wind: 360°/1.0 m/s
+Validity: 2026-12-06T03:18:00Z
+Temp: 4.0°C, Humidity: 81%, Wind: 50°/2.6 m/s
