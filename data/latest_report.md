@@ -1,33 +1,33 @@
-# LFPB weather report — 2026-12-11T20:29:34.882180+00:00
+# LFPB weather report — 2026-12-12T10:43:00.034125+00:00
 
-## Open-Meteo daily max (2026-12-11)
+## Open-Meteo daily max (2026-12-12)
 
 | Model | Prev (°C) | Now (°C) | Delta |
 |---|---|---|---|
-| ecmwf_ifs025 | 8.8 | 8.6 | -0.2 |
-| gfs_seamless | 9.8 | 9.8 | 0.0 |
-| icon_seamless | 9.9 | 9.9 | 0.0 |
-| meteofrance_seamless | 9.6 | 9.6 | 0.0 |
-| ukmo_seamless | 10.2 | 10.2 | 0.0 |
-| gem_seamless | 9.1 | 9.6 | +0.5 |
+| ecmwf_ifs025 | 8.6 | 8.6 | 0.0 |
+| gfs_seamless | 9.8 | 8.7 | -1.1 |
+| icon_seamless | 9.9 | 7.9 | -2.0 |
+| meteofrance_seamless | 9.6 | 7.8 | -1.8 |
+| ukmo_seamless | 10.2 | 8.2 | -2.0 |
+| gem_seamless | 9.6 | 8.6 | -1.0 |
 
-Consensus range: **8.6–10.2°C** (mean 9.6°C)
+Consensus range: **7.8–8.7°C** (mean 8.3°C)
 
 ## TAF
-Issued: 2026-12-11T17:00:00.000Z
+Issued: 2026-12-12T05:36:00.000Z
 ```
-TAF LFPB 111700Z 1118/1218 33005KT CAVOK BECMG 1121/1123 VRB02KT BECMG 1205/1208 19005KT
+TAF AMD LFPB 120536Z 1206/1306 20005KT CAVOK BECMG 1213/1215 BKN013 PROB40 TEMPO 1215/1219 4000 -RA BKN007 TEMPO 1219/1303 1200 DZRA OVC004 TEMPO 1303/1306 4000 -RA BKN006
 ```
 
 **TAF changed since last run.**
 Previous:
 ```
-TAF AMD LFPB 110231Z 1102/1124 29010KT 9999 BKN020 PROB40 TEMPO 1103/1112 4000 -SHRA SCT014TCU BECMG 1115/1117 CAVOK
+TAF LFPB 111700Z 1118/1218 33005KT CAVOK BECMG 1121/1123 VRB02KT BECMG 1205/1208 19005KT
 ```
 
 ## METAR (latest)
-`METAR LFPB 112000Z AUTO 33003KT 9999 OVC035 06/03 Q1022 NOSIG`
+`METAR LFPB 121030Z AUTO 18005KT CAVOK 06/02 Q1024 NOSIG`
 
 ## Meteo-France station observation (Le Bourget, 95088001)
-Validity: 2026-12-11T20:24:00Z
-Temp: 5.9°C, Humidity: 80%, Wind: 330°/1.4 m/s
+Validity: 2026-12-12T10:30:00Z
+Temp: 6.1°C, Humidity: 77%, Wind: 180°/2.7 m/s
