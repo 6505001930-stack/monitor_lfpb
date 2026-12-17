@@ -1,14 +1,14 @@
 {
-  "run_time": "2026-12-16T19:45:15.719552+00:00",
-  "forecast_day": "2026-12-16",
+  "run_time": "2026-12-17T01:07:47.469411+00:00",
+  "forecast_day": "2026-12-17",
   "models": {
-    "ecmwf_ifs025": 9.5,
+    "ecmwf_ifs025": 10.1,
     "gfs_seamless": 10.5,
-    "icon_seamless": 10.8,
-    "meteofrance_seamless": 10.8,
-    "ukmo_seamless": 10.5,
-    "gem_seamless": 10.9
+    "icon_seamless": 10.9,
+    "meteofrance_seamless": 10.6,
+    "ukmo_seamless": 10.7,
+    "gem_seamless": 11.1
   },
-  "taf_raw": "TAF LFPB 161700Z 1618/1718 17008KT CAVOK BECMG 1619/1622 20012KT BECMG 1702/1704 BKN013 PROB40 TEMPO 1703/1704 4000 -RA BKN008 BECMG 1704/1706 BKN007 TEMPO 1706/1709 3000 -DZ BKN004 BECMG 1709/1710 BKN008 PROB30 TEMPO 1710/1712 BKN003 BECMG 1712/1713 BKN014",
-  "metar_raw": "METAR LFPB 161930Z AUTO 16006KT CAVOK 07/05 Q1016 NOSIG"
+  "taf_raw": "TAF LFPB 162300Z 1700/1724 20010KT CAVOK BECMG 1702/1704 BKN006 OVC012 TEMPO 1704/1710 3000 -RADZ BKN006 BECMG 1710/1712 BKN025 BECMG 1720/1722 BKN008",
+  "metar_raw": "METAR LFPB 170100Z AUTO 17010KT 9999 -RA FEW055/// OVC067/// ///TCU 09/06 Q1014 RERA BECMG NSW BKN006 OVC012"
 }
