@@ -1,17 +1,17 @@
-# LFPB weather report — 2027-01-02T08:24:09.808112+00:00
+# LFPB weather report — 2027-01-02T15:38:22.260981+00:00
 
 ## Open-Meteo daily max (2027-01-02)
 
 | Model | Prev (°C) | Now (°C) | Delta |
 |---|---|---|---|
-| ecmwf_ifs025 | 6.7 | 6.7 | 0.0 |
-| gfs_seamless | 6.6 | 6.7 | +0.1 |
-| icon_seamless | 6.8 | 6.6 | -0.2 |
-| meteofrance_seamless | 6.8 | 7.1 | +0.3 |
-| ukmo_seamless | 7.2 | 7.0 | -0.2 |
-| gem_seamless | 5.8 | 5.9 | +0.1 |
+| ecmwf_ifs025 | 6.7 | 6.6 | -0.1 |
+| gfs_seamless | 6.7 | 6.8 | +0.1 |
+| icon_seamless | 6.6 | 7.3 | +0.7 |
+| meteofrance_seamless | 7.1 | 7.0 | -0.1 |
+| ukmo_seamless | 7.0 | 6.9 | -0.1 |
+| gem_seamless | 5.9 | 6.2 | +0.3 |
 
-Consensus range: **5.9–7.1°C** (mean 6.7°C)
+Consensus range: **6.2–7.3°C** (mean 6.8°C)
 
 ## TAF
 Issued: 2026-12-31T17:00:00.000Z
@@ -22,8 +22,8 @@ TAF LFPB 311700Z 3118/0118 24015G25KT CAVOK TEMPO 3118/3124 BKN025TCU BECMG 0103
 No change since last run.
 
 ## METAR (latest)
-`METAR LFPB 020800Z AUTO 26004KT CAVOK 01/00 Q0998`
+`METAR LFPB 021530Z AUTO 25009KT 9999 FEW028/// BKN032/// BKN038/// ///CB 07/02 Q1002`
 
 ## Meteo-France station observation (Le Bourget, 95088001)
-Validity: 2027-01-02T08:12:00Z
-Temp: 1.0°C, Humidity: 93%, Wind: 220°/0.6 m/s
+Validity: 2027-01-02T15:30:00Z
+Temp: 6.7°C, Humidity: 73%, Wind: 250°/4.5 m/s

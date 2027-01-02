@@ -1,14 +1,14 @@
 {
-  "run_time": "2027-01-02T08:24:09.808112+00:00",
+  "run_time": "2027-01-02T15:38:22.260981+00:00",
   "forecast_day": "2027-01-02",
   "models": {
-    "ecmwf_ifs025": 6.7,
-    "gfs_seamless": 6.7,
-    "icon_seamless": 6.6,
-    "meteofrance_seamless": 7.1,
-    "ukmo_seamless": 7.0,
-    "gem_seamless": 5.9
+    "ecmwf_ifs025": 6.6,
+    "gfs_seamless": 6.8,
+    "icon_seamless": 7.3,
+    "meteofrance_seamless": 7.0,
+    "ukmo_seamless": 6.9,
+    "gem_seamless": 6.2
   },
   "taf_raw": "TAF LFPB 311700Z 3118/0118 24015G25KT CAVOK TEMPO 3118/3124 BKN025TCU BECMG 0103/0105 19020G30KT BKN009 BKN020 TEMPO 0105/0110 2000 RA BECMG 0110/0112 22020G40KT BKN020TCU BECMG 0113/0115 26025G50KT BECMG 0117/0118 26025G40KT",
-  "metar_raw": "METAR LFPB 020800Z AUTO 26004KT CAVOK 01/00 Q0998"
+  "metar_raw": "METAR LFPB 021530Z AUTO 25009KT 9999 FEW028/// BKN032/// BKN038/// ///CB 07/02 Q1002"
 }
